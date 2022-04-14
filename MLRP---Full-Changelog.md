@@ -1,0 +1,620 @@
+### Version 1.139.253 (April 5th 2022)
+
+* Moved all Royalty patches to My Little RimPony - Royalty.
+* Updated list of names used for NPC faction settlements.
+* Reduced the cost of the technology required to build Screwballs to 400 (was 600).
+
+### Version 1.139.250 (March 31st 2022)
+
+* Added a patch which should allow the imperial faction to utilise NPC faction mercenaries for quests.
+	* This patch is only applied if the Royalty DLC is enabled.
+* Other Royalty patches now check to see if the DLC is enabled first.
+* All constructable buildings added by this mod have been put in their own category in the Architect menu to make finding them easier.
+* Added nine new bills to the Nightmare Moon statue.
+	* Bionic Tongue: ((565 / 3) * 1.5) = 282.5 chocolate (rounded to 283; total silver cost is 849)
+	* Bionic Ear: ((785 / 3) * 1.5) = 392.5 chocolate (rounded to 393; total silver cost is 1179)
+	* Bionic Stomach: ((785 / 3) * 1.5) = 392.5 chocolate (rounded to 393; total silver cost is 1179)
+	* Bionic Arm: ((1030 / 3) * 1.5) = 515 chocolate (total silver cost is 1545)
+	* Bionic Eye: ((1030 / 3) * 1.5) = 515 chocolate (total silver cost is 1545)
+	* Bionic Leg: ((1030 / 3) * 1.5) = 515 chocolate (total silver cost is 1545)
+	* Bionic Heart: ((1030 / 3) * 1.5) = 515 chocolate (total silver cost is 1545)
+	* Bionic Spine: ((1030 / 3) * 1.5) = 515 chocolate (total silver cost is 1545)
+	* Bionic Wing: ((1090 / 3) * 1.5) = 545 chocolate (total silver cost is 1635)
+	* You cannot return these items to the statue.
+	* Bionic wing recipe requires the RimPonk mod.
+	* Market values for base items were obtained from the RimWorld wiki.
+* Added five new bills to the Daybreaker statue.
+	* Convert 1000 silver into jade: 1000 silver has a market value of $1000; dividing this by 5 will give you 200 jade.
+	* Convert 1000 silver into steel: 1000 silver has a market value of $1000; dividing this by 1.9 will give you 526 steel.
+	* Convert 1000 silver into plasteel: 1000 silver has a market value of $1000; dividing this by 9 will give you 111 plasteel.
+	* Convert 1000 silver into uranium: 1000 silver has a market value of $1000; dividing this by 6 will give you 167 uranium.
+	* Convert 1000 silver into gold: 1000 silver has a market value of $1000; dividing this by 10 will give you 100 gold.
+	* You cannot convert these materials into silver; these bills are handy if you don't want to wait for mining or caravans.
+* Building a Nightmare Moon statue now requires 5 advanced components (was 10).
+* Building a Daybreaker statue now requires 5 advanced components (was 10).
+* Edited description of Sweetie Bot and moved what was originally there to the loading screen tips section.
+* Increased hitpoints of Sweetie Bot turrets from 250 to 380 in order to bring their durability in line with the autocannon and uranium slug turrets.
+* Increased range of Sweetie Bot turrets from 40 to 45.9 in order to bring them in line with the uranium slug turret.
+* Sweetie Bot turrets in need of rearming will now show the standard barrel image used by other turrets.
+* RimPonk: Commented out the patch which would start the NPC faction as allied if you created a new colony with any of the Mane Six in it.
+* RimPonk Unique Pawns: Commented out the patch which would start the NPC faction as allied if you created a new colony with Celestia in it.
+* Made some more changes to patches for XML Extensions.
+	* Configuring plushie crafting skill is now done with a slider.
+	* Configuring Sweetie Bot touch accuracy is now done with a slider.
+	* Configuring Sweetie Bot short range accuracy is now done with a slider.
+	* Configuring Sweetie Bot medium range accuracy is now done with a slider.
+	* Configuring Sweetie Bot long range accuracy is now done with a slider.
+	* Configuring brony trait commonality is now done with a slider.
+	* Configuring anti brony trait commonality is now done with a slider.
+	* Configuring how much medicine is spawned by Nurse Redheart is now done with a slider (max 300).
+	* Configuring how often medicine is spawned by Nurse Redheart is now done with a slider (max 60 days, equivalent to one in-game year).
+
+### Version 1.123.232 (March 25th 2022)
+
+* Removed support for version 1.0 of RimWorld.
+	* A version of this mod which is compatible with it can be found here: https://steamcommunity.com/sharedfiles/filedetails/?id=2783974303
+	* Please note that many things will have been changed or removed in order to make it compatible.
+* Daybreaker wasn't working as a moisture pump, so she has undergone a massive transformation.
+	* She is now a statue, like Nightmare Moon; the building materials are the same, except you use a Celestia plush instead of a Luna plush.
+	* She will allow you to convert 100 of either jade, steel, plasteel, uranium or gold into whatever the equivalent market value is of another.
+		* Example #1: Convert steel into uranium. Steel has a market value of 1.9, and uranium has a market value of 6. 100 steel has a total market value of $190; dividing this by 6 means you will get 32 (rounded up) uranium for your 100 steel.
+		* Example #2: Convert 100 gold into jade. Gold has a market value of 10, and jade has a market value of 5. 100 gold has a total market value of $1000; dividing this by 5 means you will get 200 jade for your 100 gold.
+	* She will now emit the same amount of heat as a wood-fired generator, as well as give off a glow.
+	* Converting materials will also require 75 chemfuel.
+	* Pawns only need to be assigned to Basic work in order to use this building.
+	* The building is now referred to as 'Statue of Daybreaker' instead of just 'Daybreaker.'
+	* The building is a bit bigger now, at 2x2 instead of 1x1; if you had Daybreaker installed in a place where this new size would cause issues, you will find that she has been automatically uninstalled (and damaged) when you load your game.
+	* Please note that you will get red errors when trying to interact with the building after reinstalling it, but I've been told those are only a one-time thing and should go away once you save and reload. However, if they do persist for some reason, you can just destroy the old ones.
+* New recipes added to the Nightmare Moon statue.
+	* Request an elephant tusk for 40 chocolate. ((80 / 3) * 1.5) = 40 (for a total silver cost of 120)
+	* Return an elephant tusk for 3 chocolate. ((80/10) / 3 = 3 chocolate)
+* Made changes to the research for Nightmare Moon.
+	* It is now called 'Evil Sisters' and unlocks the ability to build both statues.
+	* Increased research cost to 7500 (was 5000).
+	* The defName has not been changed; if you already had the old tech researched, the game will ask you to complete the extra 2500 points of research that was added. Any techprints you had applied should still be available.
+* Fixed being unable to uninstall and reinstall statues of Daybreaker.
+* Fixed being unable to uninstall and reinstall statues of Nightmare Moon.
+* Fixed being unable to uninstall and reinstall plushie benches.
+* Vanilla Achievements Expanded: The achievement to build Daybreaker is now worth 50 points (was 25).
+* Vanilla Achievements Expanded: Renamed the achievement to craft a rainbow laser to Emphasis On 'Harm.'
+* RimPonk Unique Pawns: Fixed NPC Faction not starting as allied if you start a new colony with Celestia in it.
+
+### Version 1.120.223 (March 20th 2022)
+
+* Made some changes to the Nightmare Moon statue.
+	* Added recipes which allow you to return exotic items to the statue, in exchange for 10% of the item's value in chocolate.
+		* AI Persona Core: ((4000/10) / 3 = 133 chocolate)
+		* Healer Mech Serum: ((1300/10) / 3 = 43 chocolate)
+		* Resurrector Mech Serum: ((1700/10) / 3 = 57 chocolate)
+		* Techprof Subpersona Core: ((1000/10) / 3 = 33 chocolate)
+		* Thrumbo Horn: ((800/10) / 3 = 27 chocolate)
+	* Added the ability to build statues using metallic stuff.
+	* The building is now referred to as 'Statue of Nightmare Moon' instead of just 'Nightmare Moon.'
+* NPC faction weapon traders now stock fewer wife throwers, and more rainbow lasers.
+* Daybreaker no longer requires chemfuel to build.
+* Daybreaker now requires 75 steel to build (was 30).
+* Daybreaker will now consume fuel properly.
+* The texture for the plushie bench no longer looks weird.
+* Addictol - Addiction Removal: Added a patch which allows NPC faction settlements and weapon traders to have it in stock.
+* RimPonk: Fixed changeling pawns being unable to use plushies.
+* RimPonk: Fixed gryphon pawns being unable to use plushies.
+* RimPonk: Fixed kirin pawns being unable to use plushies.
+* RimPonk Unique Pawns: Added a patch which will start the NPC faction as allied if you create a new colony with Celestia in it.
+* XML Extensions: Tidied up the settings window.
+
+### Version 1.112.213 (March 17th 2022)
+
+* Added Daybreaker (building).
+	* She's basically a moisture pump that runs on chemfuel, thus eliminating the need to build power conduits all over the place.
+	* Requires a Celestia plush, 75 chemfuel, 4 components and 30 steel to construct.
+	* Unlocked when you research the standard moisture pump.
+* Added Nightmare Moon (building).
+	* Provides exotic items - persona cores, healer/resurrector mech serums, techprof cores and thrumbo horns - in exchange for chocolate.
+	* Requires 12 Construction skill, 500 stone blocks, a Luna plushie, 10 advanced components, 150 steel and 100 gold to construct.
+	* Can only be built on terrain which supports heavy structures.
+	* Pawns only need to be assigned to Basic work in order to use this building.
+	* The amount of chocolate required is worked out by taking the market value of the item you want, dividing it by the market value of chocolate (three silver), and then multiplying that figure by 1.5; if you then multiply the result by 3, it works out at a 50% increase in the price.
+		* AI Persona Core: ((4000 / 3) * 1.5) = 1999.5 (rounded to 2000, for a total silver cost of 6000)
+		* Healer Mech Serum: ((1300 / 3) * 1.5) = 649.5 (rounded to 650, for a total silver cost of 1950)
+		* Resurrector Mech Serum: ((1700 / 3) * 1.5) = 850.5 (rounded to 850, for a total silver cost of 2550)
+		* Techprof Subpersona Core: ((1000 / 3) * 1.5) = 499.5 (rounded to 500, for a total silver cost of 1500)
+		* Thrumbo Horn: ((800 / 3) * 1.5) = 400 (for a total silver cost of 1200)
+	* You will need to research this building before you can construct it.
+		* Requires a hi-tech research bench.
+		* Requires a multi-analyser.
+		* Requires three (very expensive) techprints.
+		* Requires advanced fabrication to be researched first.
+* Vanilla Achievements Expanded: Added achievement to build Daybreaker.
+* Vanilla Achievements Expanded: Added achievement to build Nightmare Moon.
+* Increased number of components stocked by NPC faction settlements to between 30 and 70 (was 20 and 70).
+* Increased number of advanced components stocked by NPC faction settlements to between 6 and 12 (was 1 and 6).
+* Updated list of names for NPC faction pawns.
+* Updated list of names for NPC faction settlements.
+
+### Version 1.108.209 (March 14th 2022)
+
+* Added Maud Pie (+25% mining speed and yield).
+* Added more patches for the XML Extensions mod.
+	* Settings to determine the accuracy of Sweetie Bot turrets at all ranges (touch, short, medium and long).
+	* A setting to determine whether or not the cost of rearming Sweetie Bot turrets is affected by game difficulty.
+	* A setting to determine whether or not Nurse Redheart spawns glitterworld medicine instead of industrial.
+	* A setting to determine how much medicine Nurse Redheart spawns.
+	* A setting to determine how much often Nurse Redheart spawns medicine.
+* Vanilla Achievements Expanded: Added achievement to obtain Maud Pie.
+* Vanilla Achievements Expanded: Increased the point value of obtaining the 'Power Of Love' achievement to 25 (was 10).
+* XML Extensions Patches: Fixed a problem - the cause of which was my fault - preventing the amount of cloth needed to make plushies from being reset properly.
+
+### Version 1.98.207 (March 12th 2022)
+
+* Added load check to ensure that this mod is loaded after XML Extensions (if enabled).
+* Added more patches for the XML Extensions mod.
+	* A setting to configure whether or not plushies become tainted if worn by a corpse.
+	* A setting to configure how common the brony trait is.
+	* A setting to configure how common the anti brony trait is.
+	* Patches for the alternate Elements of Harmony and Cutie Mark Crusaders recipes that will take into account the cloth value you set for individual plushies.
+* Made some changes to the patches for Vanilla Achievements Expanded.
+	* Renamed the achievement for making Apple Bloom to 'Blooming Marvellous.'
+	* Updated textures used for achievements with ones that aren't so blurry.
+* Fixed being able to make the Elements of Harmony with just 300 cloth.
+* Fixed plushie traders not stocking Elements of Harmony.
+* Fixed recipe for making the Elements of Harmony using plushies appearing in the bill list twice.
+* Fixed recipe for making the Cutie Mark Crusaders using plushies appearing in the bill list twice.
+* Fixed an error which caused you to earn the achievement for making a legendary rainbow laser after making a legendary tennis ball launcher.
+* Updated list of male names for NPC faction pawns.
+* Updated list of female names for NPC faction pawns.
+
+### Version 1.93.198 (March 5th 2022)
+
+* If you have XML Extensions enabled, you can now access customisable settings for this mod by going to Options and clicking 'More Mod Settings.'
+	* Change how much cloth is needed to make plushies.
+	* Change the crafting skill needed to make plushies.
+	* Change the market value of plushies.
+	* Change whether or not bronies can be violent.
+* Fixed an error which caused you to earn the achievement for obtaining Nurse Redheart after making a Shining Armour plush.
+* Sweetie Belle now reduces food poison chance by 10% (was 5%).
+
+### Version 1.89.196 (February 28th 2022)
+
+* Removed the multiplayer compatibility patch, as it turns out it's not required.
+* NPC faction bulk goods traders should now be stocking plant-based foods such as rice and corn.
+* NPC faction combat suppliers now have a 50% chance of stocking an Orbital Friendship Cannon.
+* Screwball now requires research before she can be built.
+	* Can be done at a simple research bench.
+	* Requires you to have researched Electricity first.
+	* Tech is Industrial level, with a cost of 600.
+* Screwball no longer requires components to build.
+* Building Screwballs now requires a minimum Construction skill of 3 (was 5).
+* Making wife throwers no longer requires you to research Gunsmithing first.
+* Nurse Redheart should no longer break down.
+* Nurse Redheart is no longer tradeable.
+* Changed the sound played when Nurse Redheart is destroyed.
+* Changed the amount of steel needed to build a plushie bench to 75 (was 50).
+* Plushie benches no longer require a minimum Construction skill to build.
+* Tweaked the description for the rainbow laser research.
+
+### Version 1.89.183 (February 24th 2022)
+
+* Added compatibility for the multiplayer mod; it has NOT been tested, so please let me know if anything breaks.
+* Fixed 'Mod geodesicdragon.rimpony has multiple Verse.BuildableDefs named PlushieBench. Skipping.' error.
+* Fixed 'Mod geodesicdragon.rimpony has multiple Verse.ThingDefs named PlushieBench. Skipping.' error.
+* Fixed 'Mod geodesicdragon.rimpony has multiple RimWorld.TraderKindDefs named MLRP_PlushieTrader. Skipping.' error.
+* Fixed '...\RimWorld\Mods\MyLittleRimPony\Defs\TraderKindDefs/TraderKinds_BronyBase.xml: unknown parse failure' error.
+* Updated the texture used for the Shining Armour plush.
+
+### Version 1.88.178 (February 22nd 2022)
+
+* Added an achievement to make ten Pinkie Pie plushies.
+* Tidied up the Patches folder by putting files into their relevant folders.
+* The creator of RimPonk has addressed the issue which made Nightmare Moon and batponies afraid of the dark, so I've removed the fixes for it from this mod.
+* Plushie benches no longer short circuit when exposed to rain.
+* Building a plushie bench no longer requires you to specify any stuff for it be made from.
+* Building a plushie bench no longer requires you to research complex clothing.
+* Plushie traders no longer stock weapons.
+* Plushie traders now stock one of each plush by default.
+* Plushie traders can now appear as orbital traders.
+* Increased silver carried by plushie traders to 2000 (was 1500).
+* Increased silver carried by NPC faction bulk goods traders to 2500 (was 500-1500).
+* Increased silver carried by NPC faction combat suppliers to 3000 (was 500-1500).
+* NPC faction weapon traders now have a slightly improved chance of stocking an Orbital Friendship Cannon.
+* Updated the texture used for the 'Power Of Love' achievement.
+* Updated the texture used for the 'Sssssssmokin'!' achievement.
+* Updated the texture used for the 'Nothing Stops The Friendship Train' achievement.
+* Updated list of random names used by NPC faction settlements.
+* Anti-bronies are back to having a -50 opinion of bronies (was -80).
+* Bronies now have a +25 opinion of other bronies (was +35).
+* Halved the number of RimPonk pony pawns that can appear as part of NPC faction groups.
+* Fixed RimPonk factions being unable to send plushie traders.
+* Tips added by this mod are no longer patched into the core tipset.
+
+How about that, then? Twenty-two changes made on Twosday.
+
+### Version 1.87.157 (February 5th 2022)
+
+* Added Nurse Redheart (building).
+	* Requires 350W of power.
+	* Spawns 5 Medicine every 10 days.
+	* Only available as a quest reward.
+* Added achievement to obtain Nurse Redheart.
+
+### Version 1.85.157 (January 30th 2022)
+
+* Added three new achievements.
+	* Craft a legendary quality wife thrower.
+	* Craft a legendary quality tennis ball launcher.
+	* Build ten Sweetie Bot turrets.
+* Fixed RimPonk pony pawns being unable to equip the Sweetie Belle plush.
+* Fixed RimPonk pony pawns being unable to equip the Shining Armour plush.
+* Fixed being able to make Rainbow Lasers before the research for it was completed.
+* Fixed job showing as 'Making Elements of Harmony' while a pawn was making the Cutie Mark Crusaders.
+* Fixed '[[MLP] My Little RimPony] Patch operation Verse.PatchOperationFindMod(RimPonk, [MLP] My Little RimPony - Ideology) failed' error.
+* Reduced combat power of brony mercenaries to 60 (was 160).
+* Reduced combat power of melee brony mercenaries to 60 (was 160).
+* Reduced combat power of elite brony mercenaries to 75 (was 200).
+* Made some adjustments to the maxPawnCostPerTotalPointsCurve for the NPC faction, which should increase the number of pawns they can utilise in combat.
+
+### Version 1.82.147 (January 29th 2022)
+
+* Added Shining Armour as a plushie (+15% to blunt, heat and sharp armour ratings).
+* Added patches which are applied if Vanilla Achievements Expanded is enabled.
+	* 28 achievements to aquire each item added by the mod, as well as making a legendary Rainbow Laser.
+	* Adds 2 more achievements to make the Ideology plushies, if that mod is enabled as well.
+* Fixed the alternate recipe for the Elements of Harmony showing the finished result as a separate item.
+* Fixed the alternate recipe for the Cutie Mark Crusaders showing the finished result as a separate item.
+
+### Version 1.51.145 (January 27th 2022)
+
+* Added patches which are applied if RimPonk is enabled.
+	* Pony pawns can equip plushies.
+	* Pony factions send plushie traders.
+	* Pony pawns can appear as part of the NPC faction.
+	* If you are playing the 'Banished Empress' scenario, the NPC faction will start as hostile.
+	* If you are playing the 'Rogue Changelings' scenario, the NPC faction will start as hostile.
+	* If you start a scenario with any of the Mane Six unique pawns, the NPC faction should start as allied.
+* Added patches which are applied if Irn-Bru And Other Scottish Delights is enabled.
+	* NPC faction settlements stock vegetarian haggis.
+	* NPC faction settlements stock Irn-Bru.
+	* NPC faction settlements stock Irn-Bru kegs.
+	* NPC faction settlements stock deep-fried chocolate.
+	* NPC faction settlements stock kilts.
+* Added a patch which is applied if Bulk Carrier is enabled.
+	* Big Macintosh: Increases carrying capacity by 50 (up from 25).
+* Fixed NPC faction settlements not selling plant-based foods such as rice and corn.
+	* You will need to wait for the settlement to restock before you see any of these items for sale.
+	* Minimum stock is 1500, maximum stock is 2500; perfect for when you're on the brink of starvation.
+* Increased amount of industrial medicine stocked by NPC faction settlements.
+* Increased amount of industrial medicine stocked by NPC faction weapon traders.
+* Increased the number of pawns in NPC faction groups, particularly for combat.
+	* I have the Factional War mod, and too many times I saw the NPC faction getting curbstomped in faction assaults, mostly due to being outnumbered.
+	* This also means more of them will raid you... I think.
+	* There are three kinds of combat group: mostly ranged with melee support, mostly melee with ranged support and entirely elite, for when names need to be taken.
+	* Settlements are now guarded by mostly elite units armed with rainbow lasers. Watch yourselves.
+* Sweetie Bot has received a bunch of software updates.
+	* Medium and long range accuracy have been increased to 80% (was 75%).
+	* Rearming cost is now affected by difficulty.
+	* Burst time reduced to 1.5 seconds (was 2).
+	* Now has a 70% chance of not exploding when damaged (was 60%).
+	* Now fires a burst of 5 shots (was 3).
+	* Now takes 30 ticks between burst shots (was 3).
+	* Maximum combat effectiveness has been increased to 100 (was 80).
+* Starlight Glimmer now reduces psychic sensitivity by 100% (Was 50%).
+	
+### Version 1.39.133 (January 20th 2022)
+
+* Added: Load order check for the MLRP Combat Extended patch. The load order should be MLRP > MLRP Ideology (if enabled) > Combat Extended > MLRP CE Patch.
+* Fixed: 'Config error in MLRP_BronyPlayer: initial will is undefined for humanlike pawn kind' error.
+* Fixed: 'Config error in MLRP_BronyPlayer: initial resistance range is undefined for humanlike pawn kind' error.
+* Fixed: The Discord lamp no longer needs to be connected to a power grid in order to work, despite not actually using any power.
+* Changed: Work value of making rainbow laser to 18000 (was 900).
+* Changed: The Discord lamp now produces the amount of light it used to; the glow radius has been increased to 12 (was 8).
+
+### Version 1.38.128 (January 16th 2022)
+
+* Added: Alternate recipes for making the Elements of Harmony and Cutie Mark Crusaders.
+	* Elements of Harmony: 1800 cloth and 100 gold.
+	* Cutie Mark Crusaders: 900 cloth.
+* Added: The Nurse Haywick plush now increases surgery success chance by 25% (on top of existing bonuses).
+* Changed: Naming rules for male and female pawns from the NPC faction.
+	* Female pawns will now use random female first and last names, though some may have the names of actual MLP characters.
+	* Male pawns will use random male first and last names but, given the lack of names available, will continue to use random female names as well.
+* Changed: Description of the Apple Bloom plush.
+* Changed: The Nurse Haywick plush now increases tend speed and quality by 25% (was 15%).
+* Changed: Pawns with the 'brony' trait now have a market value offset of -50%, making them either less profitable to sell or less expensive to buy.
+* Changed: Description of 'anti brony' trait.
+* Changed: Description of -80 opinion that anti bronies have of bronies (seen when mousing over a pawns name in the 'Social' tab).
+* Changed: The Applejack plush now gives a +25% bonus to plant work speed and yield (was 15%).
+* Changed: The Fluttershy plush now gives a +25% bonus to animal tame and train chance (was 15%).
+* Changed: The Pinkie Pie plush now improves social impact by 25% (was 20%).
+* Changed: The Rainbow Dash plush now increases move speed by 1 (was 0.5).
+* Changed: The Rarity plush now improves trade prices by 25% (was 20%).
+* Changed: The Twilight Sparkle plush now increases research speed by 25% (was 20%).
+* Changed: The Izzy Moonbow plush now increases opinions of others by 25% (was 10%).
+* Changed: The Apple Bloom plush now increases immunity gain speed by 50% (was 25%).
+* Changed: The Scootaloo plush now increases injury healing speed by 50% (was 25%).
+* Changed: The Celestia plush now reduces mental break threshold by 25% (was 20%).
+* Changed: The Cadence plush now reduces pain shock threshold by 25% (was 20%).
+* Changed: Pawns with the brony trait now have a +35 opinion of their fellow bronies (was +25).
+* Changed: The Discord lamp now requires 300 cloth to build, instead of a Discord plush.
+* Changed: The Discord lamp no longer requires power, but it now produces a little less light; the glow radius has been reduced to 8 (was 12).
+
+### Version 1.35.107 (January 12th 2022)
+
+* Added: Starting pawns in the Brony Community scenario now have a chance to have a random plushie (excluding Rainbow Dash) in their inventory.
+* Added: Members of the NPC faction will now use MLP themed names.
+	* The names are chosen in one of two ways:
+		* A random first name followed by a random last name, which can lead to names such as 'Apple Dash' or 'Twilight Belle.'
+		* A random single name, such as 'Celestia' or 'Rarity.'
+	* There are 60 single names and 84 first/last names available for the game to choose from. Feel free to suggest more, but make sure you check the lists first to see what I've already got; you can find them in MyLittleRimPony\Languages\English\Strings\NameBanks.
+* Added: Custom bulk goods trader for the NPC faction.
+	* Stocks a lot of cloth and kibble.
+	* Sells farm animals and pets, and also buys exotic animals.
+	* Does not sell drugs, beer, raw meat or pemmican.
+* Added: Custom combat supplier for the NPC faction.
+	* Sells armour, wife throwers, tennis ball launchers and rainbow lasers.
+	* Has a chance to stock an Orbital Friendship Cannon.
+	* Buys drugs (the only brony trader to do so).
+* Added: The Brony Community scenario now starts with three (unbonded) horses.
+* Added: If you have Irn-Bru And Other Scottish Delights enabled, a patch allows the NPC faction to send Scottish goods traders.
+* Added: If you have Reverse Engineered Mechanoid Shields enabled, a patch allows the NPC faction to send mechanoid shield traders.
+* Fixed: Members of the NPC faction can not having the 'Brawler' trait.
+* Fixed: Scootaloo plush using incorrect texture.
+* Fixed: 'Faction [NAME] of def MLRP_NPC_Faction has no usable PawnGroupMakers for parms... etc' error.
+* Changed: Starting pawn clothing in the Brony Community scenario is now made of devilstrand.
+* Changed: Starting pawns in the Brony Community scenario should now be wearing flak armour by default.
+* Changed: Pawns with the 'anti brony' trait now have a -80 opinion of bronies (was -50).
+* Changed: Removed bedrolls from the Brony Community scenario.
+* Changed: Screwball now generates 250W of power (was 200).
+* Changed: Increased the starting silver for the Brony community scenario to 800 (was 500).
+* Changed: Reduced the starting steel for the Brony community scenario to 300 (was 500).
+* Changed: NPC faction villagers now spawn with normal quality gear.
+* Changed: NPC faction villagers now have 6-12 in non-combat skills (was 6-15).
+* Changed: The NPC faction is now capable of starting sieges.
+* Changed: NPC faction settlements should now be guarded by more elite mercenaries. Plan your attacks accordingly.
+* Removed patches for adding making modded factions friendly to the NPC faction; the latter has been set up so that it is not a natural enemy, so it should now be friendly towards everyone except for rough outlander, rough tribal, pirate and fierce tribal factions.
+
+### Version 1.28.92 (January 6th 2022)
+
+* Added Anti-brony trait.
+	* -50 opinion of bronies. (Thanks again to Aelanna for both helping with the C# needed to make this work, and for being so damn patient.)
+	* -20 to mood if forced to carry a plushie.
+	* This trait is more common to find than the brony trait.
+* Added: Bronies now have a +25 opinion of other bronies. Let the magic of friendship grow!	
+* Added: Pawns with the brony trait now receive +10 to mood as long as they have a plushie equipped.
+	* Stacks with the bonus granted by the Izzy Moonblow plush for +20 total.
+* Pawns with the brony trait should no longer suffer the following mental breaks:
+	* Berserk
+	* Drug binge (extreme)
+	* Drug binge (major)
+	* Insulting spree
+	* Murderous rage
+	* Sadistic rage
+	* Slaughterer
+	* Targeted insulting spree
+* NPC Faction: Villagers no longer have a chance to spawn with implants or bionics.
+* NPC Faction: Now sends exotic goods trader caravans.
+* NPC Faction: Increased the number of people in trade caravans.
+* NPC Faction: Reduced the number of villagers and increased the number of mercenaries defending settlements.
+* NPC Faction: Mercenaries now have 'brony' in their names, to better distinguish them from any other mercenaries that might exist in your game.
+* NPC Faction: Reduced combat power of elite mercenaries to 200 (was 320).
+* NPC Faction: Villagers now spawn with awful quality gear.
+* NPC Faction: Elite mercenaries now spawn with excellent quality gear.
+* NPC Faction: Elite mercenaries are now armed solely with the rainbow laser. May Randy have mercy on your souls.
+* NPC Faction: Reduced shooting, melee and medicine skills of all mercenary types.
+	* Regular
+		* 6-12 Shooting (was 6-15)
+		* 3-5 Melee (was 6-15)
+		* 4-8 Medicine (was 4-12)
+	* Melee
+		* 7-12 Melee (was 8-15)
+		* 4-8 Medicine (was 4-12)
+	* Elite
+		* 10-15 Shooting (was 13-20)
+		* 10-15 Melee (was 13-20)
+		* 8-12 Medicine (was 8-16)
+* Removed the start up sound for the Brony Community scenario.
+
+### Version 1.25.66 (January 4th 2022)
+
+* Added NPC brony faction.
+	* Can be added to the map before starting a new colony.
+	* Employs mercenaries for defense (or attack if you end up as hostile with them).
+		* Villager: They have very poor fighting skill, but are good at other things; they will not resist being arrested and have little resistance and will. They are usually armed with a wife thrower and equipped with a flak vest.
+		* Standard mercenary: Equipped with recon armour and uses assault rifles or advanced industrial level guns.
+		* Melee mercenary: Equipped with plate armour and uses decent/advanced medieval melee weapons, axes or longswords.
+		* Elite mercenary: Equipped with marine armour - though this is patched to cataphract if Royalty is installed - and uses heavy weapons, single use weapons, sniper rifles, spacer level guns or even the Rainbow Laser. Has exceptional fighting skill and a 30% chance to have implants of some kind.
+		* Villagers will have a Big Macintosh plush, while mercenaries will use Rainbow Dash. Mercenaries can also have good medical skills on top of their combat abilities, making them good soldiers to recruit for your own colony.
+	* Hostile to rough outlander, pirate and fierce/savage tribal factions.
+		* Made friendly towards the following modded factions via patches:
+			* Militaires Sans Frontiers (MSF)
+			* Elite Crew
+			* RimCraft factions
+			* These patches are only applied if the appropriate mod exists; let me know if you'd like other modded factions added to the 'friendly' list.
+	* Uses MLP themed names for factions and settlements; feel free to submit more via Discord.
+	* Settlements have a range of stock.
+		* Cloth and gold are abundant.
+		* Random plushies can be found at varying prices.
+		* Does not sell drugs or beer.
+		* Will never buy or sell slaves.
+		* Always has at least 1-3 wife throwers and tennis ball launchers and one Rainbow Laser in stock.
+		* Small chance to stock an Orbital Friendship Cannon.
+		* Also sells Screwballs, with at least 1 available on every restock.
+		* Does not sell meat; only stocks vegetarian meals.
+	* Probably needs to be tweaked to hell and back to balance things out; let me know via Discord.
+	* Thanks to Aelanna, Princess of Evil and UdderlyEvelyn from the official RimWorld Discord server for helping with XML.
+* Added Screwball (generates 200W of power).
+	* Will never break down.
+	* Ideal for powering deep mining drills.
+	* Requires 300 cloth and 2 components to build.
+	* Requires that you research Electricity first.
+* Added Sweetie Bot, a turret that shoots rainbow lasers.
+	* Accurate at medium to long range; fires a burst every three seconds.
+	* Requires that you research the Rainbow Laser first.
+	* 60% chance to not explode when damaged, though the explosion is quite large if she does (6 tiles).
+	* Requires 200W of power, 300 cloth, 2 components, 2 advanced components, 50 plasteel and 15+ Construction skill to build.
+	* Requires steel to refresh after firing.
+	* Sweetie Bot is an OC and has been used in this mod without permission; she can be removed if the genuine owner requests it via my Discord server.
+	* Thanks to Chaosi and Zephyr Moon from the UKBP Discord for giving me the idea to add her.
+* Added Apple Bloom (+25% to immunity gain speed).
+* Added Scootaloo (+25% to injury healing speed).
+* Added the Cutie Mark Crusaders.
+	* Made by combining Apple Bloom, Sweetie Belle and Scootaloo.
+	* Grants the bonuses of all three Crusaders.
+	* Market value of 900 silver.
+* Sweetie Belle no longer causes a mood debuff.
+* Brony Community scenario: You now start with two Screwballs to help power your turrets while you get your colony organised.
+* Brony Community scenario: Now uses the faction and settlement naming rules introduced with the NPC faction.
+* The plushie trader now has a chance of stocking a tennis ball launcher.
+* Weapons added by this mod should no longer be biocodable.
+* Increased market value of the Elements of Harmony to 2000 silver (was 1500).
+
+### Version 1.19.60 (December 31st 2021)
+
+* Added Sweetie Belle (+20 to cooking speed, -5% chance of poisoning meals and -3 mood).
+* Fixed not being able to build the Discord lamp until Electricity was researched.
+* Made About.xml a bit smaller; two new files can be found in the About folder with information about what the mod does and where the art came from.
+
+### Version 1.18.58 (December 27th 2021)
+
+* Added the Discord Lamp.
+	* It gives the same amount of light as a standalone lamp.
+	* Requires a Discord plush to build.
+	* Can be built without researching Electricity first.
+* The tennis ball launcher should no longer appear as a potential relic.
+
+### Version 1.17.57 (December 17th 2021)
+
+* Added the Tennis Ball Launcher.
+	* It's basically a smoke launcher, except it looks like Izzy and the smoke bombs are tennis balls.
+	* Requires 75 steel, 4 components, an Izzy plush and 3 crafting to make at the plushie bench.
+	* Thanks to Chaosi and Swirly Fungus from the UKBP Discord for giving me the idea (possibly by accident).
+* The wife thrower is now made at the plushie bench.
+* Brony Community scenario: You should now start with the same level of technology as a crashlanded playthrough (in other words, you shouldn't need to research how to cut stones or build proper beds).
+* Brony Community scenario: Your starting bronies should now be wearing all cloth apparel.
+* Brony Community scenario: The Empire is no longer permanently hostile.
+* Fixed 'Config error in MLRP_EOH_Fire: Sounds with non-on-camera subsounds should use MapOnly context.' error.
+* Fixed 'Config error in MLRP_BronyFaction: raidLootValueFromPointsCurve must be defined' error.
+
+You can now download an expansion for this mod that adds items related to the Ideology DLC.
+Get it here: https://steamcommunity.com/sharedfiles/filedetails/?id=2684300411
+
+### Version 1.16.51 (December 11th 2021)
+
+* Added Cheerilee (+50% to global learning factor).
+* Added plushie trader.
+	* Quite rare, but can be requested from the comms console.
+	* Sent by tribal, outlander and imperial factions.
+	* Buys and sells both cloth and plushies, with a small chance to also have a Rainbow Laser available.
+* Fixed 'Could not resolve cross-reference: No Verse.SoundDef named BronyScenario_StartSound found to give to Verse.ThingDef PonyPlush_RainbowDash (using undefined sound instead)' error.
+* Removed techprint requirement for researching the rainbow laser.
+* Reduced research cost of the rainbow laser to 5000 (was 6000).
+* The wife thrower should no longer appear as a potential relic.
+* The rainbow laser should no longer appear as a potential relic.
+
+### Version 1.14.46 (October 3rd 2021)
+
+* Added Izzy Moonbow (+10 to mood and opinions of others boosted by 10%).
+* Added a weaponised version of the Elements of Harmony, called the Rainbow Laser, which - as the name implies - fires rainbows at your enemies.
+	* Requires 10 Crafting to make using 1 plush Element, 100 plasteel, 3 advanced components and 50 gold.
+	* Must research 'Rainbow Laser' first, which itself requires precision rifling, a techprint (obtainable from imperial and outlander factions), a hi-tech research bench and a multi-analyser.
+	* Can only be made at the plushie bench.
+	* Please let me know how it handles; I fear I might have made it a bit too overpowered.
+* Rainbow Dash now properly increases melee hit chance by 5% (was 0.5).
+* Rainbow Dash now properly increases shooting accuracy by 5% (was 0.5).
+* Fixed the Elements of Harmony providing incorrect bonuses (such as 10% plant yield instead of the 15% I updated it to on the AJ plush).
+* The secret item - okay, fine, the Orbital Friendship Cannon - can now be rearmed by using 100 gold. You still can't make it yourself, though.
+* Increased the volume of the sound played when aiming the Orbital Friendship Cannon.
+* Decreased the volume of the sound played when firing the Orbital Friendship Cannon.
+* Decreased the volume of the sound played when starting the 'Brony Community' scenario.
+* Added flak jackets and flak pants to the starting items for the 'Brony Community' scenario.
+
+### Version 1.12.38 (September 14th 2021)
+
+* Added Discord (+25% global work speed).
+* Added 'Brony' trait.
+	* Incapable of violence.
+	* +6 to Social skill.
+	* Quite a rare trait to find.
+	* Does not suffer a mood penalty from being insulted.
+	* Doesn't think any less of pawns who are disfigured.
+	* Doesn't think any less of pawns who are physically unsightly or physically hideous.
+	* Doesn't think any less of pawns with an annoying voice.
+	* Doesn't think any less of pawns with creepy breathing.	
+	* Doesn't think any less of pawns who insult them.
+	* Can still go on insulting sprees if their mood is low enough.
+* Added 'Brony Community' scenario.
+	* Start with three people, chosen from eight.
+	* All starting pawns have the 'Brony' trait.
+	* Start with Gun Turret research already completed.
+	* Start with 500 silver, 15 components, 3 cloth bedrolls, 60 packaged survival meals, 4 steel mini turrets, 500 steel, 500 wood, 3 plasteel flak helmets and 3 flak vests.
+		* AUTHOR'S NOTE: Since your starting pawns are all pacifists, it only seems fair to give them armour.
+* Plushies no longer count as clothing for nudist pawns.
+* Replaced one of the sounds used by the secret item with something less horrible (though even that depends on your personal tastes).
+* Reduced tend speed granted by Nurse Haywick to 15% (was 20).
+* Nurse Haywick now increases tend quality by 15% on top of the tend speed bonus.
+* Applejack now increases plant work speed and yield by 15% (was 10).
+* Fluttershy now increases animal tame and train chances by 15% (was 10).
+
+### Version 1.9.29 (July 11th 2021)
+
+* Mod is now compatible with the RimWorld 1.3 patch.
+* Added a super secret new item that cannot be made anywhere. Keep your eyes on traders and quest rewards!
+* Fixed incorrect preview image.
+* The wife thrower now uses an image of Shining Armour instead of Cadence.
+* Edited the description of the wife thrower.
+* Edited the description of Nurse Haywick.
+
+### Version 1.8.25 (June 27th 2021)
+
+* Added Starlight Glimmer (-50% psychic sensitivity).
+* Added the Elements of Harmony.
+	* Created using one of each of the Mane Six plus 100 gold. 
+	* This item gives all of the bonuses of each Mane Six plush, allowing you to have all of the benefits of them at once.
+	* Making one requires a Crafting skill of at least 10.
+* Rainbow Dash now increases melee hit chance by 0.5 (was 0.2).
+* Rainbow Dash now increases shooting accuracy by 0.5 (was 0.2).
+* Corrected a minor error in the description for Princess Cadence.
+* Speaking of Cadence, you can now turn her into a weapon at a smithy.
+	* She has the same stats as the pila.
+	* Shining Armour not included.
+* Plushies should now become tainted if worn by a corpse.
+
+### Version 1.5.21 (May 5th 2021)
+
+* Added Big Macintosh (+25kg to maximum carry weight).
+* Rainbow Dash now increases move speed by 0.5 (was 0.1).
+* Rainbow Dash now increases melee hit chance by 0.2 (was 0.1).
+* Rainbow Dash now increases shooting accuracy by 0.2 (was 0.1).
+
+### Version 1.4.18 (March 20th 2021)
+
+* Fixed colonists being unable to use the plushie bench once bills were assigned.
+	* Thanks to New Mareland from my Discord server for bringing the issue to my attention.
+	* Thanks to Bradson from the RimWorld Discord for helping with XML.
+
+### Version 1.4.17 (February 7th 2021)
+
+* Added the plushie bench; all plushies are now made here, thus reducing the amount of extra clutter at the tailoring bench.
+	* Costs 50 steel and 2 components to build.
+	* Requires 120W of power.
+	* Can operate without power at 50% reduced speed.
+	* Affected by tool chests.
+* Pinkie Pie now gives a 20% bonus to social impact.
+* Rarity now gives a 20% trade price improvement.
+* Increased the rest multiplier bonus given by Princess Luna to 50% (was 20%).
+	* AUTHOR'S NOTE: A 20% bonus was barely noticeable; by increasing it, it means that the plush effectively grants a better version of the 'Quick Sleeper' trait.
+
+### Version 1.3.14 (January 25th 2021)
+
+* Added Princess Cadence (+20% pain shock threshold).
+* Reduced market value of all 9 plushies to 200 silver (was 500).
+* Rarity now gives a +10 bonus to pawn beauty and +10% to mining speed.
+
+### Version 1.2.3 (January 6th 2021)
+
+* Added Princess Celestia (-20% mental break threshold).
+* Added Princess Luna (+20% rest rate multiplier).
+* Removed animal gather speed and gather yield from Fluttershy; tame chance and training chance have been increased by a further 5% each.
+* Flipped Haywick's image to be more in line with the others.
+
+### Version 1.0.1 (January 3rd 2021)
+
+* Initial Release.
