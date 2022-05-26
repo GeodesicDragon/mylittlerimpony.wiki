@@ -55,4 +55,4 @@ These plushies will only appear if you have the Ideology DLC enabled.
 
 These plushies will only appear if you have a certain mod enabled.
 
-* Unicorn Twilight (A RimWorld of Magic): +15% to max energy, +15% to energy regen and ability cooldowns reduced by 10%.
+* Unicorn Twilight (A RimWorld of Magic): +15% to max energy, +15% to energy regen and cooldowns reduced by 10%.
