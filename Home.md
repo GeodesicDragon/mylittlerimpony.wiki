@@ -2,7 +2,7 @@
 
 My Little RimPony is a mod for RimWorld which adds various _My Little Pony_ themed items to the game.
 
-This wiki will cover everything that the mod adds, allowing you to see at a glance just what is on offer.
+This wiki will cover everything that the mod adds, allowing you to see at a glance just what is on offer. Some things might be missing, but I am working on ensuring that everything is covered. However, as it stands right now, it covers the basics at least.
 
 # DISCLAIMER
 
