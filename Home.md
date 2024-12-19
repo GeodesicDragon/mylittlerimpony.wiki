@@ -10,4 +10,4 @@ _My Little Pony_ and all associated characters - except for Nurse Haywick - are 
 
 # DISCORD
 
-https://discord.gg/BGKnpza
+https://discord.gg/DAd2EHeJWk
