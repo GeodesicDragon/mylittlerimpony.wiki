@@ -16,8 +16,8 @@ The full changelog can be viewed [here](https://github.com/GeodesicDragon/mylitt
 
 The credits for this mod can be viewed [here](https://github.com/GeodesicDragon/mylittlerimpony/blob/main/MyLittleRimPony/About/Credits.txt).
 
-# Discord
+# Steam Group
 
-Join the Discord server to make suggestions, provide feedback on development, or get access to unstable builds!
+Join the Steam group to make suggestions, provide feedback on development, or get access to unstable builds!
 
-https://discord.gg/DAd2EHeJWk
+https://steamcommunity.com/groups/mylittlerimpony
